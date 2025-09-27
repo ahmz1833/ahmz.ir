@@ -1,0 +1,2 @@
+# Netlify redirects file
+/redirect http://127.0.0.1:3333/flag 302
