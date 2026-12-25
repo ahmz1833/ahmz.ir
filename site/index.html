@@ -42,7 +42,7 @@ setTimeout(function(){document.documentElement.classList.remove('booting')},6000
     <a href="#about">About</a>
     <a href="#start">Start</a>
   </nav>
-  <a class="cv" href="/cv/">CV</a>
+  <a class="cv" href="/cv/" target="_blank" rel="noopener">CV</a>
 </header>
 
 <main id="main">
@@ -50,7 +50,7 @@ setTimeout(function(){document.documentElement.classList.remove('booting')},6000
   <div class="panel">
     <h1><span class="glyphs">AH MZ</span> <span class="full">Amirhossein Mohammadzadeh</span></h1>
     <p class="lead">Infrastructure and Production Platform Engineer at Divar. Computer Engineering student at Sharif University of Technology.</p>
-    <p class="actions"><a class="btn" href="/cv/">Read the CV</a> <a href="mailto:ahmz.ut@gmail.com">ahmz.ut@gmail.com</a></p>
+    <p class="actions"><a class="btn" href="/cv/" target="_blank" rel="noopener">Read the CV</a> <a href="mailto:ahmz.ut@gmail.com">ahmz.ut@gmail.com</a></p>
   </div>
 </section>
 
@@ -58,21 +58,21 @@ setTimeout(function(){document.documentElement.classList.remove('booting')},6000
   <div class="panel">
     <h2>About</h2>
     <p>I work on the systems other software stands on. My projects run from assembly on bare processors to production clusters, and to the editors people write in.</p>
-    <p>The rest of this page climbs through those layers, one at a time. If you only need the facts, <a href="/cv/">read the CV</a> or <a href="/amirhossein-mohammadzadeh-cv.pdf">download it as a PDF</a>.</p>
+    <p>The rest of this page climbs through those layers, one at a time. If you only need the facts, <a href="/cv/" target="_blank" rel="noopener">read the CV</a> or <a href="/amirhossein-mohammadzadeh-cv.pdf" target="_blank" rel="noopener">download it as a PDF</a>.</p>
   </div>
 </section>
 
 <section id="teaching" class="layer">
   <div class="panel">
     <h2>Teaching</h2>
-    <p>I am Head TA for Computer Structure and Language at Sharif, where students first meet assembly. I built <a href="https://github.com/ahmz1833/Cross-Arch">Cross-Arch</a> for it: one toolchain that compiles, runs and debugs code for seven architectures.</p>
+    <p>I am Head TA for Computer Structure and Language at Sharif, where students first meet assembly. I built <a href="https://github.com/ahmz1833/Cross-Arch" target="_blank" rel="noopener">Cross-Arch</a> for it: one toolchain that compiles, runs and debugs code for seven architectures.</p>
     <figure class="isa">
       <figcaption>The same function, <code>return 42</code>, assembled for <span id="isa-name">x86-64</span></figcaption>
       <pre id="isa-code"><code>b8 2a 00 00 00   mov  eax, 42
 c3               ret</code></pre>
       <div class="chips" id="isa" role="group" aria-label="Architecture"></div>
     </figure>
-    <p>I have also been a TA for Fundamentals of Programming, Advanced Programming, and Engineering Probability and Statistics. For MIPS I maintain a <a href="https://github.com/ahmz1833/vscode-mars-mips">VS Code extension</a> around the MARS simulator.</p>
+    <p>I have also been a TA for Fundamentals of Programming, Advanced Programming, and Engineering Probability and Statistics. For MIPS I maintain a <a href="https://github.com/ahmz1833/vscode-mars-mips" target="_blank" rel="noopener">VS Code extension</a> around the MARS simulator.</p>
   </div>
 </section>
 
@@ -96,9 +96,9 @@ c3               ret</code></pre>
 <section id="platforms" class="layer">
   <div class="panel">
     <h2>Platforms</h2>
-    <p><a href="https://cms.simoj.ir"><strong>Simorgh</strong></a> is an online judge built on Kubernetes for software, hardware and AI contests. It runs code nobody should trust, so every submission gets its own sandbox. The source is private.</p>
+    <p><a href="https://cms.simoj.ir" target="_blank" rel="noopener"><strong>Simorgh</strong></a> is an online judge built on Kubernetes for software, hardware and AI contests. It runs code nobody should trust, so every submission gets its own sandbox. The source is private.</p>
     <p>I am technical architect and infrastructure lead for Iran's National AI Olympiad.</p>
-    <p><a href="https://github.com/ahmz1833/server-setup"><strong>server-setup</strong></a> is my Ansible collection for hardening and running Debian and Ubuntu servers. It covers Nginx, TLS, Docker and k3s, and is published on <a href="https://galaxy.ansible.com/ui/repo/published/ahmz1833/server_setup/">Ansible Galaxy</a>.</p>
+    <p><a href="https://github.com/ahmz1833/server-setup" target="_blank" rel="noopener"><strong>server-setup</strong></a> is my Ansible collection for hardening and running Debian and Ubuntu servers. It covers Nginx, TLS, Docker and k3s, and is published on <a href="https://galaxy.ansible.com/ui/repo/published/ahmz1833/server_setup/" target="_blank" rel="noopener">Ansible Galaxy</a>.</p>
   </div>
 </section>
 
@@ -106,23 +106,23 @@ c3               ret</code></pre>
   <div class="panel">
     <h2>Experience</h2>
     <p><strong>Infrastructure and Production Platform Engineer, Divar</strong><br>December 2025 to present. I look after production Kubernetes, service mesh, DNS, databases and observability.</p>
-    <p><a href="https://github.com/ahmz1833/kube-netcheck"><strong>kube-netcheck</strong></a> is my open-source network checker for Kubernetes. Each node probes the others from the host network and from the pod network. Break something here to see why it uses both.</p>
+    <p><a href="https://github.com/ahmz1833/kube-netcheck" target="_blank" rel="noopener"><strong>kube-netcheck</strong></a> is my open-source network checker for Kubernetes. Each node probes the others from the host network and from the pod network. Break something here to see why it uses both.</p>
     <div class="fault">
       <div class="chips"><button type="button" data-fault="node">Break a node</button><button type="button" data-fault="cni">Break the pod network</button></div>
       <p id="fault-status" role="status">All probes pass on both networks.</p>
     </div>
-    <p><a href="https://github.com/ahmz1833/cert-manager-webhook-cdnir"><strong>cert-manager-webhook-cdnir</strong></a> lets cert-manager issue certificates through CDN.ir DNS.</p>
+    <p><a href="https://github.com/ahmz1833/cert-manager-webhook-cdnir" target="_blank" rel="noopener"><strong>cert-manager-webhook-cdnir</strong></a> lets cert-manager issue certificates through CDN.ir DNS.</p>
   </div>
 </section>
 
 <section id="editors" class="layer">
   <div class="panel">
     <h2>Editors</h2>
-    <p><a href="https://raastaeditor.ir"><strong>Raasta</strong></a> is a Markdown and MDX editor that gets Persian and mixed-direction text right. It ships on <a href="https://www.npmjs.com/package/@raasta/editor">npm</a>, for <a href="https://marketplace.visualstudio.com/items?itemName=ahmz1833.raasta">VS Code</a> and as <a href="https://github.com/ahmz1833/raasta">source</a>.</p>
+    <p><a href="https://raastaeditor.ir" target="_blank" rel="noopener"><strong>Raasta</strong></a> is a Markdown and MDX editor that gets Persian and mixed-direction text right. It ships on <a href="https://www.npmjs.com/package/@raasta/editor" target="_blank" rel="noopener">npm</a>, for <a href="https://marketplace.visualstudio.com/items?itemName=ahmz1833.raasta" target="_blank" rel="noopener">VS Code</a> and as <a href="https://github.com/ahmz1833/raasta" target="_blank" rel="noopener">source</a>.</p>
     <label class="bidi">Type Persian or English. Each line finds its own direction.
       <textarea dir="auto" rows="3" spellcheck="false">سلام! این خط از راست شروع می‌شود، حتی با Kubernetes وسطش.
 This one starts from the left.</textarea></label>
-    <p><a href="https://ahmz1833.github.io/gonja/"><strong>Gonja</strong></a> is an S3 asset manager you can embed in an admin panel, in Persian and English. There is a <a href="https://ahmz1833.github.io/gonja/demo/">live demo</a>.</p>
+    <p><a href="https://ahmz1833.github.io/gonja/" target="_blank" rel="noopener"><strong>Gonja</strong></a> is an S3 asset manager you can embed in an admin panel, in Persian and English. There is a <a href="https://ahmz1833.github.io/gonja/demo/" target="_blank" rel="noopener">live demo</a>.</p>
   </div>
 </section>
 
@@ -133,7 +133,7 @@ This one starts from the left.</textarea></label>
       <li><strong>Head of Systems, Student Scientific Chapter</strong>, Sharif CE, this academic year. I built and deployed Janus, the chapter's single sign-on service.</li>
       <li><strong>Head of Offsite, Winter Seminar Series</strong>, Sharif.</li>
       <li><strong>Documentation Officer, Student Scientific Chapter</strong>, earlier term.</li>
-      <li><strong>Contributor to <a href="https://byte-mag.ir">Byte</a></strong>, the department's student magazine.</li>
+      <li><strong>Contributor to <a href="https://byte-mag.ir" target="_blank" rel="noopener">Byte</a></strong>, the department's student magazine.</li>
     </ul>
     <div class="contact" id="contact">
       <p class="fa" lang="fa" dir="rtl">امیرحسین محمدزاده</p>
@@ -141,10 +141,10 @@ This one starts from the left.</textarea></label>
       <ul>
         <li><a href="mailto:amir.mohammadzadeh@divar.ir">Work email</a></li>
         <li><a href="mailto:amirh.mzadeh02@sharif.ir">University email</a></li>
-        <li><a href="https://github.com/ahmz1833">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/ahmz1833">LinkedIn</a></li>
-        <li><a href="https://t.me/ahmz1833">Telegram</a></li>
-        <li><a href="/cv/">CV</a></li>
+        <li><a href="https://github.com/ahmz1833" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/ahmz1833" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://t.me/ahmz1833" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a href="/cv/" target="_blank" rel="noopener">CV</a></li>
       </ul>
     </div>
   </div>
