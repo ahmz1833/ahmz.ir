@@ -63,11 +63,19 @@ function advance(dir, amount) {
   else go(i + dir)
 }
 
+// The Raasta demo scrolls its own text first, then hands the wheel back to the page.
+function scrollsInside(el, dy) {
+  for (const box = el.closest?.('.raasta, .rst-editor'); box && el; el = el === box ? null : el.parentElement) {
+    if (el.scrollHeight - el.clientHeight < 2 || !/auto|scroll/.test(getComputedStyle(el).overflowY)) continue
+    if (dy > 0 ? el.scrollTop + el.clientHeight < el.scrollHeight - 1 : el.scrollTop > 0) return true
+  }
+  return false
+}
+
 let lastWheel = 0, lastDelta = 0, sum = 0
 addEventListener('wheel', (e) => {
   if (touch.matches || e.ctrlKey || e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return
-  const field = e.target.closest?.('textarea')
-  if (field && (e.deltaY > 0 ? field.scrollTop + field.clientHeight < field.scrollHeight - 1 : field.scrollTop > 0)) return
+  if (scrollsInside(e.target, e.deltaY)) return
   e.preventDefault()
   const now = performance.now(), delta = e.deltaY * [1, 32, innerHeight][e.deltaMode], size = Math.abs(delta)
   const fresh = now - lastWheel > 140
@@ -84,7 +92,7 @@ addEventListener('wheel', (e) => {
 }, { passive: false })
 
 addEventListener('keydown', (e) => {
-  if (touch.matches || locked() || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('textarea')) return
+  if (touch.matches || locked() || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('.raasta, .rst-editor, input, textarea, [contenteditable]')) return
   if (e.key === ' ' && e.target.closest?.('button, a')) return
   const dir = { ArrowDown: 1, PageDown: 1, ' ': e.shiftKey ? -1 : 1, ArrowUp: -1, PageUp: -1 }[e.key]
   if (!dir && e.key !== 'Home' && e.key !== 'End') return
@@ -271,3 +279,29 @@ if (scene && !still && !booted && !location.hash && scrollY < 10) {
 } else {
   root.classList.remove('booting')
 }
+
+// Raasta is about 780 KB on the wire, so fetch it only when the Editors section comes near.
+const demo = $('.raasta')
+new IntersectionObserver(async ([hit], watch) => {
+  if (!hit.isIntersecting) return
+  watch.disconnect()
+  try {
+    const { createEditor } = await import('/raasta/editor.js')
+    const host = document.createElement('div')
+    const value = 'سلام! این خط از راست شروع می‌شود، حتی با **Kubernetes** وسطش.\n\nThis one starts from the left. Edit both.\n\n- [x] راست‌چین و چپ‌چین کنار هم\n- [ ] Try the split view'
+    demo.replaceChildren(host)
+    createEditor(host, {
+      value,
+      format: 'md',
+      theme: 'dark',
+      locale: 'en',
+      katexFontsUrl: '/raasta/fonts/',
+      features: { mermaid: false, images: false },
+      layout: { height: '268px', toolbarOverflow: 'menu' },
+      chrome: {
+        toolbar: ['bold', 'italic', 'link', '|', 'heading', 'bulletList', 'taskList', 'table', '|', 'toggleDir', 'insertZwnj', '|', 'mode'],
+        statusBar: false,
+      },
+    })
+  } catch (e) { console.error(e) } // The static sample stays in place.
+}, { rootMargin: '60% 0px' }).observe(demo)

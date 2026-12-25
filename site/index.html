@@ -49,7 +49,7 @@ setTimeout(function(){document.documentElement.classList.remove('booting')},6000
 <section id="start" class="layer hero">
   <div class="panel">
     <h1><span class="glyphs">AH MZ</span> <span class="full">Amirhossein Mohammadzadeh</span></h1>
-    <p class="lead">Infrastructure and Production Platform Engineer at Divar. Computer Engineering student at Sharif University of Technology.</p>
+    <p class="lead">Infrastructure and Production Platform Engineer at Divar since December 2025. B.Sc. student in Computer Engineering at Sharif University of Technology since 2023.</p>
     <p class="actions"><a class="btn" href="/cv/" target="_blank" rel="noopener">Read the CV</a> <a href="mailto:ahmz.ut@gmail.com">ahmz.ut@gmail.com</a></p>
   </div>
 </section>
@@ -65,21 +65,21 @@ setTimeout(function(){document.documentElement.classList.remove('booting')},6000
 <section id="teaching" class="layer">
   <div class="panel">
     <h2>Teaching</h2>
-    <p>I was Head TA for Computer Structure and Language at Sharif, where students first meet assembly. I built <a href="https://github.com/ahmz1833/Cross-Arch" target="_blank" rel="noopener">Cross-Arch</a> for it: one toolchain that compiles, runs and debugs code for seven architectures.</p>
+    <p>In Fall 2025 I was Head TA for Computer Structure and Language at Sharif, where students first meet assembly. I built <a href="https://github.com/ahmz1833/Cross-Arch" target="_blank" rel="noopener">Cross-Arch</a> for it: one toolchain that compiles, runs and debugs code for seven architectures.</p>
     <figure class="isa">
       <figcaption>The same function, <code>return 42</code>, assembled for <span id="isa-name">x86-64</span></figcaption>
       <pre id="isa-code"><code>b8 2a 00 00 00   mov  eax, 42
 c3               ret</code></pre>
       <div class="chips" id="isa" role="group" aria-label="Architecture"></div>
     </figure>
-    <p>I have also been a TA for Fundamentals of Programming, Advanced Programming, and Engineering Probability and Statistics. For MIPS I maintain a <a href="https://github.com/ahmz1833/vscode-mars-mips" target="_blank" rel="noopener">VS Code extension</a> around the MARS simulator.</p>
+    <p>I have also been a TA for Fundamentals of Programming, Advanced Programming, and Engineering Probability and Statistics. For MIPS I wrote a <a href="https://github.com/ahmz1833/vscode-mars-mips" target="_blank" rel="noopener">VS Code extension</a> around the MARS simulator.</p>
   </div>
 </section>
 
 <section id="education" class="layer flip">
   <div class="panel">
     <h2>Education</h2>
-    <p><strong>B.Sc. in Computer Engineering</strong>, Sharif University of Technology, 2023 to present. GPA <strong>19.11 out of 20</strong> over 105 credits.</p>
+    <p><strong>B.Sc. in Computer Engineering</strong>, Sharif University of Technology, since 2023. GPA <strong>19.11 out of 20</strong> over my first 105 credits.</p>
     <dl class="grades">
       <div><dt>Operating Systems</dt><dd>20</dd></div>
       <div><dt>Computer Architecture</dt><dd>20</dd></div>
@@ -97,7 +97,7 @@ c3               ret</code></pre>
   <div class="panel">
     <h2>Platforms</h2>
     <p><a href="https://cms.simoj.ir" target="_blank" rel="noopener"><strong>Simorgh</strong></a> is an online judge built on Kubernetes for software, hardware and AI contests. It runs code nobody should trust, so every submission gets its own sandbox. The source is private.</p>
-    <p>I am technical architect and infrastructure lead for Iran's National AI Olympiad.</p>
+    <p>Since summer 2026 I have been technical head of Iran's National AI Olympiad, responsible for its architecture and infrastructure.</p>
     <p><a href="https://github.com/ahmz1833/server-setup" target="_blank" rel="noopener"><strong>server-setup</strong></a> is my Ansible collection for hardening and running Debian and Ubuntu servers. It covers Nginx, TLS, Docker and k3s, and is published on <a href="https://galaxy.ansible.com/ui/repo/published/ahmz1833/server_setup/" target="_blank" rel="noopener">Ansible Galaxy</a>.</p>
   </div>
 </section>
@@ -105,7 +105,7 @@ c3               ret</code></pre>
 <section id="experience" class="layer flip">
   <div class="panel">
     <h2>Experience</h2>
-    <p><strong>Infrastructure and Production Platform Engineer, Divar</strong><br>December 2025 to present. I look after production Kubernetes, service mesh, DNS, databases and observability.</p>
+    <p><strong>Infrastructure and Production Platform Engineer, Divar</strong><br>Since December 2025. Production Kubernetes, service mesh, DNS, databases and observability.</p>
     <p><a href="https://github.com/ahmz1833/kube-netcheck" target="_blank" rel="noopener"><strong>kube-netcheck</strong></a> is my open-source network checker for Kubernetes. Each node probes the others from the host network and from the pod network. Break something here to see why it uses both.</p>
     <div class="fault">
       <div class="chips"><button type="button" data-fault="node">Break a node</button><button type="button" data-fault="cni">Break the pod network</button></div>
@@ -119,9 +119,10 @@ c3               ret</code></pre>
   <div class="panel">
     <h2>Editors</h2>
     <p><a href="https://raastaeditor.ir" target="_blank" rel="noopener"><strong>Raasta</strong></a> is a Markdown and MDX editor that gets Persian and mixed-direction text right. It ships on <a href="https://www.npmjs.com/package/@raasta/editor" target="_blank" rel="noopener">npm</a>, for <a href="https://marketplace.visualstudio.com/items?itemName=ahmz1833.raasta" target="_blank" rel="noopener">VS Code</a> and as <a href="https://github.com/ahmz1833/raasta" target="_blank" rel="noopener">source</a>.</p>
-    <label class="bidi">Type Persian or English. Each line finds its own direction.
-      <textarea dir="auto" rows="3" spellcheck="false">سلام! این خط از راست شروع می‌شود، حتی با Kubernetes وسطش.
-This one starts from the left.</textarea></label>
+    <div class="raasta" role="group" aria-label="Raasta editor, live demo">
+      <p dir="auto">سلام! این خط از راست شروع می‌شود، حتی با <strong>Kubernetes</strong> وسطش.</p>
+      <p dir="auto">This one starts from the left. Edit both.</p>
+    </div>
     <p><a href="https://ahmz1833.github.io/gonja/" target="_blank" rel="noopener"><strong>Gonja</strong></a> is an S3 asset manager you can embed in an admin panel, in Persian and English. There is a <a href="https://ahmz1833.github.io/gonja/demo/" target="_blank" rel="noopener">live demo</a>.</p>
   </div>
 </section>
@@ -130,10 +131,10 @@ This one starts from the left.</textarea></label>
   <div class="panel">
     <h2>Community</h2>
     <ul class="roles">
-      <li><strong>Head of Systems, Student Scientific Chapter</strong>, Sharif CE, this academic year. I built and deployed Janus, the chapter's single sign-on service.</li>
-      <li><strong>Head of Offsite, Winter Seminar Series</strong>, Sharif.</li>
-      <li><strong>Documentation Officer, Student Scientific Chapter</strong>, earlier term.</li>
-      <li><strong>Contributor to <a href="https://byte-mag.ir" target="_blank" rel="noopener">Byte</a></strong>, the department's student magazine.</li>
+      <li><strong>Head of Systems, Student Scientific Chapter</strong>, Sharif CE, 2026–27. I built and deployed Janus, the chapter's single sign-on service.</li>
+      <li><strong>Head of Offsite, 11th Winter Seminar Series</strong>, Sharif, December 2026.</li>
+      <li><strong>Documentation Officer, Student Scientific Chapter</strong>, 2024–26.</li>
+      <li><strong><a href="https://byte-mag.ir" target="_blank" rel="noopener">Byte</a></strong>, the department's student magazine, since 2024: copy editing, page layout and articles, then technical staff.</li>
     </ul>
     <div class="contact" id="contact">
       <p class="fa" lang="fa" dir="rtl">امیرحسین محمدزاده</p>

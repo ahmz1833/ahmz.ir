@@ -58,8 +58,9 @@ pre code{font-size:1em}
 .grades div{display:flex;justify-content:space-between;gap:24px;padding:7px 0;border-bottom:1px solid #fff2}
 .grades dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
 .fault p{margin:.7rem 0 0;min-height:3.2em}
-.bidi{display:block;font-weight:600}
-textarea{display:block;width:100%;margin-top:10px;padding:12px 14px;resize:vertical;color:var(--fg);background:#0008;border:1px solid #fff4;border-radius:8px;font:400 1rem/1.8 var(--sans);unicode-bidi:plaintext;text-align:start}
+.raasta{height:270px;overflow:hidden;background:#0d0b0c;border:1px solid #fff4;border-radius:10px;font-family:var(--sans)}
+.raasta>p{margin:0;padding:12px 18px 0}
+.raasta .rst-editor{--rst-bg:#0d0b0c;--rst-bar-bg:#171213;--rst-surface:#171213;--rst-surface-2:#241c1b;--rst-fg:var(--fg);--rst-fg-muted:var(--soft);--rst-border:#fff3;--rst-accent:var(--hot);--rst-accent-fg:#1b0d04;--rst-font-sans:var(--sans);--rst-font-mono:var(--mono);--rst-radius:8px;border:0}
 .roles{list-style:none;padding:0}
 .roles li{padding:9px 0;border-bottom:1px solid #fff2}
 .contact p{margin:0}
