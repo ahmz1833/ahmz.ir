@@ -64,7 +64,8 @@ pre code{font-size:1em}
 .roles{list-style:none;padding:0}
 .roles li{padding:9px 0;border-bottom:1px solid #fff2}
 .contact p{margin:0}
-.fa{font:400 1.5rem/1.7 Vazirmatn,sans-serif;text-align:left}
+.nb{white-space:nowrap}
+.name{font-size:1.4rem;font-weight:700}
 .mail{font-size:clamp(1.3rem,1rem + 1.6vw,2rem);font-weight:700}
 .contact ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 0;padding:0}
 
