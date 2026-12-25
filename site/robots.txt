@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Allow: /redirect
-
 Sitemap: https://ahmz.ir/sitemap.xml

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amirhossein Mohammadzadeh (AH MZ), platform engineer</title>
+<meta name="description" content="Infrastructure and Production Platform Engineer at Divar and Computer Engineering student at Sharif University of Technology. CV, projects, teaching and contact.">
+<link rel="canonical" href="https://ahmz.ir/">
+<meta property="og:title" content="Amirhossein Mohammadzadeh (AH MZ)">
+<meta property="og:description" content="From machine code to clusters. CV, projects, teaching and contact.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://ahmz.ir/">
+<meta property="og:image" content="https://ahmz.ir/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0605">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/recursive-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>
+/* Hide the page only while it really boots; if the module never runs, show it anyway. */
+document.documentElement.classList.add('booting');
+setTimeout(function(){document.documentElement.classList.remove('booting')},6000);
+</script>
+<script type="module" src="/main.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Amirhossein Mohammadzadeh","alternateName":["AH MZ","ahmz1833","امیرحسین محمدزاده"],"url":"https://ahmz.ir/","jobTitle":"Infrastructure and Production Platform Engineer","worksFor":{"@type":"Organization","name":"Divar"},"affiliation":{"@type":"CollegeOrUniversity","name":"Sharif University of Technology"},"sameAs":["https://github.com/ahmz1833","https://www.linkedin.com/in/ahmz1833"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <a class="mark" href="#start">AH MZ</a>
+  <nav aria-label="Sections" class="climb">
+    <a href="#community">Community</a>
+    <a href="#editors">Editors</a>
+    <a href="#experience">Experience</a>
+    <a href="#platforms">Platforms</a>
+    <a href="#education">Education</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#about">About</a>
+    <a href="#start">Start</a>
+  </nav>
+  <a class="cv" href="/cv/">CV</a>
+</header>
+
+<main id="main">
+<section id="start" class="layer hero">
+  <div class="panel">
+    <h1><span class="glyphs">AH MZ</span> <span class="full">Amirhossein Mohammadzadeh</span></h1>
+    <p class="lead">Infrastructure and Production Platform Engineer at Divar. Computer Engineering student at Sharif University of Technology.</p>
+    <p class="actions"><a class="btn" href="/cv/">Read the CV</a> <a href="mailto:ahmz.ut@gmail.com">ahmz.ut@gmail.com</a></p>
+  </div>
+</section>
+
+<section id="about" class="layer">
+  <div class="panel">
+    <h2>About</h2>
+    <p>I work on the systems other software stands on. My projects run from assembly on bare processors to production clusters, and to the editors people write in.</p>
+    <p>The rest of this page climbs through those layers, one at a time. If you only need the facts, <a href="/cv/">read the CV</a> or <a href="/amirhossein-mohammadzadeh-cv.pdf">download it as a PDF</a>.</p>
+  </div>
+</section>
+
+<section id="teaching" class="layer">
+  <div class="panel">
+    <h2>Teaching</h2>
+    <p>I am Head TA for Computer Structure and Language at Sharif, where students first meet assembly. I built <a href="https://github.com/ahmz1833/Cross-Arch">Cross-Arch</a> for it: one toolchain that compiles, runs and debugs code for seven architectures.</p>
+    <figure class="isa">
+      <figcaption>The same function, <code>return 42</code>, assembled for <span id="isa-name">x86-64</span></figcaption>
+      <pre id="isa-code"><code>b8 2a 00 00 00   mov  eax, 42
+c3               ret</code></pre>
+      <div class="chips" id="isa" role="group" aria-label="Architecture"></div>
+    </figure>
+    <p>I have also been a TA for Fundamentals of Programming, Advanced Programming, and Engineering Probability and Statistics. For MIPS I maintain a <a href="https://github.com/ahmz1833/vscode-mars-mips">VS Code extension</a> around the MARS simulator.</p>
+  </div>
+</section>
+
+<section id="education" class="layer flip">
+  <div class="panel">
+    <h2>Education</h2>
+    <p><strong>B.Sc. in Computer Engineering</strong>, Sharif University of Technology, 2023 to present. GPA <strong>19.11 out of 20</strong> over 105 credits.</p>
+    <dl class="grades">
+      <div><dt>Operating Systems</dt><dd>20</dd></div>
+      <div><dt>Computer Architecture</dt><dd>20</dd></div>
+      <div><dt>Computer Structure and Language</dt><dd>20</dd></div>
+      <div><dt>Data Structures and Algorithms</dt><dd>20</dd></div>
+      <div><dt>Digital Systems Design</dt><dd>20</dd></div>
+      <div><dt>Computer Networks</dt><dd>19.2</dd></div>
+      <div><dt>Advanced Topics in Secure Computing 2, graduate course</dt><dd>19.2</dd></div>
+      <div><dt>Data and Network Security</dt><dd>19.1</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="platforms" class="layer">
+  <div class="panel">
+    <h2>Platforms</h2>
+    <p><a href="https://cms.simoj.ir"><strong>Simorgh</strong></a> is an online judge built on Kubernetes for software, hardware and AI contests. It runs code nobody should trust, so every submission gets its own sandbox. The source is private.</p>
+    <p>I am technical architect and infrastructure lead for Iran's National AI Olympiad.</p>
+    <p><a href="https://github.com/ahmz1833/server-setup"><strong>server-setup</strong></a> is my Ansible collection for hardening and running Debian and Ubuntu servers. It covers Nginx, TLS, Docker and k3s, and is published on <a href="https://galaxy.ansible.com/ui/repo/published/ahmz1833/server_setup/">Ansible Galaxy</a>.</p>
+  </div>
+</section>
+
+<section id="experience" class="layer flip">
+  <div class="panel">
+    <h2>Experience</h2>
+    <p><strong>Infrastructure and Production Platform Engineer, Divar</strong><br>December 2025 to present. I look after production Kubernetes, service mesh, DNS, databases and observability.</p>
+    <p><a href="https://github.com/ahmz1833/kube-netcheck"><strong>kube-netcheck</strong></a> is my open-source network checker for Kubernetes. Each node probes the others from the host network and from the pod network. Break something here to see why it uses both.</p>
+    <div class="fault">
+      <div class="chips"><button type="button" data-fault="node">Break a node</button><button type="button" data-fault="cni">Break the pod network</button></div>
+      <p id="fault-status" role="status">All probes pass on both networks.</p>
+    </div>
+    <p><a href="https://github.com/ahmz1833/cert-manager-webhook-cdnir"><strong>cert-manager-webhook-cdnir</strong></a> lets cert-manager issue certificates through CDN.ir DNS.</p>
+  </div>
+</section>
+
+<section id="editors" class="layer">
+  <div class="panel">
+    <h2>Editors</h2>
+    <p><a href="https://raastaeditor.ir"><strong>Raasta</strong></a> is a Markdown and MDX editor that gets Persian and mixed-direction text right. It ships on <a href="https://www.npmjs.com/package/@raasta/editor">npm</a>, for <a href="https://marketplace.visualstudio.com/items?itemName=ahmz1833.raasta">VS Code</a> and as <a href="https://github.com/ahmz1833/raasta">source</a>.</p>
+    <label class="bidi">Type Persian or English. Each line finds its own direction.
+      <textarea dir="auto" rows="3" spellcheck="false">سلام! این خط از راست شروع می‌شود، حتی با Kubernetes وسطش.
+This one starts from the left.</textarea></label>
+    <p><a href="https://ahmz1833.github.io/gonja/"><strong>Gonja</strong></a> is an S3 asset manager you can embed in an admin panel, in Persian and English. There is a <a href="https://ahmz1833.github.io/gonja/demo/">live demo</a>.</p>
+  </div>
+</section>
+
+<section id="community" class="layer last">
+  <div class="panel">
+    <h2>Community</h2>
+    <ul class="roles">
+      <li><strong>Head of Systems, Student Scientific Chapter</strong>, Sharif CE, this academic year. I built and deployed Janus, the chapter's single sign-on service.</li>
+      <li><strong>Head of Offsite, Winter Seminar Series</strong>, Sharif.</li>
+      <li><strong>Documentation Officer, Student Scientific Chapter</strong>, earlier term.</li>
+      <li><strong>Contributor to <a href="https://byte-mag.ir">Byte</a></strong>, the department's student magazine.</li>
+    </ul>
+    <div class="contact" id="contact">
+      <p class="fa" lang="fa" dir="rtl">امیرحسین محمدزاده</p>
+      <p><a class="mail" href="mailto:ahmz.ut@gmail.com">ahmz.ut@gmail.com</a></p>
+      <ul>
+        <li><a href="mailto:amir.mohammadzadeh@divar.ir">Work email</a></li>
+        <li><a href="mailto:amirh.mzadeh02@sharif.ir">University email</a></li>
+        <li><a href="https://github.com/ahmz1833">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/ahmz1833">LinkedIn</a></li>
+        <li><a href="https://t.me/ahmz1833">Telegram</a></li>
+        <li><a href="/cv/">CV</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+</body>
+</html>
